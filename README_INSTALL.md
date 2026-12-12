@@ -1,4 +1,23 @@
-# PH Dental App Docs — Repo Ready ZIP
+# Install DentAli for evaluation
+
+This guide is for a development or evaluation environment, not a live clinic deployment. Use synthetic records and a separate Supabase instance or test project.
+
+1. Install Node.js 22 (the version used in [CI](./.github/workflows/quality.yml)).
+2. In the repository root, install the locked dependencies:
+
+   ```bash
+   npm ci
+   ```
+
+3. Copy [.env.example](./.env.example) to `.env.local`. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` for your test instance. Set `NEXT_PUBLIC_SITE_URL` to `http://localhost:3000` for local evaluation. Do not copy production credentials into this file or commit it.
+4. Set up the test database using the repository's [Supabase migrations](./supabase/migrations). Before applying migrations with the Supabase CLI, confirm that its target is your test instance, not a live clinic. Leave live payments, messaging, and scheduled jobs unconfigured for evaluation.
+5. Run `npm run dev`, then open [localhost:3000](http://localhost:3000). Opening the app verifies that the development server starts; authenticated workflows also need a configured test database and test staff account.
+
+Use `npm run quality:ci` for the same code checks as CI. If you report a problem, use synthetic data and omit credentials and identifiable screenshots.
+
+For the product documentation, start at the [documentation index](./docs/00_README_START_HERE.md).
+
+## Existing documentation bundle notes
 
 Bu ZIP repo kök dizinine açılacak şekilde hazırlandı.
 

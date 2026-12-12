@@ -12,6 +12,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Full setup: [README_INSTALL.md](./README_INSTALL.md).
 
+## Try DentAli safely
+
+Use the [installation guide](./README_INSTALL.md) with a separate test Supabase project and synthetic records. Do not connect a live clinic database or include patient records, production credentials, or identifiable screenshots in issues or pull requests.
+
+## Contributing
+
+When reporting a bug, describe the affected workflow, steps to reproduce it with synthetic data, and the expected and actual behavior. For a pull request, describe what changed and run `npm run quality:ci`. For changes to a clinic workflow, include the relevant end-to-end test results when available.
+
 ## Scripts
 
 | Command | Purpose |
